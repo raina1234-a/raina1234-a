@@ -1,4 +1,8 @@
-
+<div align="center">
+  <img src="./profile-banner.png"
+       width="100%"
+       alt="Raina's AI banner">
+</div>
 <div align="center">
 
 <img src="assets/profile-banner.png" width="100%" />
