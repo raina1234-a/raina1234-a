@@ -54,8 +54,6 @@
 |---|---|---|
 | Starbucks Customer Segmentation | Customer behaviour analysis and clustering | Python, PCA, K-Means |
 | Reddit Moderation Classifier | NLP-based content classification | Python, TF-IDF, XGBoost |
-| Medical RAG Chatbot | Question answering using document retrieval | RAG, FAISS, LangGraph |
-| Stock Price Forecasting | Time-series forecasting | Python, SARIMA |
 | Multi-Agent Travel Planner | AI agents for travel planning | LangGraph, LLMs |
 
 ## 📈 What I'm Exploring
