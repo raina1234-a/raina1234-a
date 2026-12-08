@@ -57,7 +57,7 @@
 | Starbucks Customer Segmentation | Customer behaviour analysis and clustering | Python, PCA, K-Means |
 | Reddit Moderation Classifier | NLP-based content classification | Python, TF-IDF, XGBoost |
 | Multi-Agent Travel Planner | AI agents for travel planning | LangGraph, LLMs |
-| [Crop Disease Classifier](https://github.com/raina1234-a/crop_disease_classifier) | Leaf disease classification using CNN and MobileNetV2 transfer learning | Python, TensorFlow, MobileNetV2, Grad-CAM |
+| Crop Disease Classifier | Leaf disease classification using CNN and MobileNetV2 transfer learning | Python, TensorFlow, MobileNetV2, Grad-CAM |
 
 ## 📈 What I'm Exploring
 
